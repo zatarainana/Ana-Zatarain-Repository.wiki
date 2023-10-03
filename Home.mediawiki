@@ -1,4 +1,4 @@
-Welcome to Ana Zatarain's wiki!
+## **Welcome to Ana Zatarain's wiki!**
 
 **Grand Jamboree, iGEM's 2022 Global Competition, France. October 2022.**
 
@@ -25,7 +25,7 @@ Map the System Excellence Awards 2022
 * https://mapthesystem.sbs.ox.ac.uk/excellence-awards-2022 
 
 
-**SOLV[ED] Youth Innovation Challenge, MIT, USA. March 2022 **
+**SOLV[ED] Youth Innovation Challenge, MIT, USA. March 2022**
 
 Solution overview:
 * https://solve.mit.edu/challenges/solv-ed-youth-innovation-challenge/solutions/57421 
