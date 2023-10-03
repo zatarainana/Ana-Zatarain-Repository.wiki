@@ -14,4 +14,4 @@ Map the System References:
 * [Tecnologico_de_Monterrey_Bibliography_PesticideUse.docx.pdf](https://github.com/zatarainana/Map-the-System/files/12795484/Tecnologico_de_Monterrey_Bibliography_PesticideUse.docx.pdf)
 
 Map the System Excellence Awards 2022
-* [Excellence Awards](Map the System Competition, University of Oxford)
+* [Excellence Awards](https://mapthesystem.sbs.ox.ac.uk/excellence-awards-2022)
