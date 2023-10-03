@@ -4,7 +4,7 @@
 
 See Webpage [here](https://solve.mit.edu/challenges/solv-ed-youth-innovation-challenge-2)
 
-My proposal was the enhancement of B. subtilis' productivity, along with synchronizing its population under a single regulatory loop through genetic modifications, to increase synthesizing level of phosphotriesterase enzyme utilized in pesticide-related bioremediation.
+My proposal was the enhancement of _B. subtilis_' productivity, along with synchronizing its population under a single regulatory loop through genetic modifications, to increase synthesizing level of phosphotriesterase enzyme utilized in pesticide-related bioremediation.
 
 Solution overview:
 * [Overview](https://solve.mit.edu/challenges/solv-ed-youth-innovation-challenge/solutions/57421 )
