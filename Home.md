@@ -9,6 +9,7 @@ Outreach and Public engagement
 * https://2022.igem.wiki/tecmonterrey-gdl/education-public-engagement
 * https://2022.igem.wiki/tecmonterrey-gdl/inclusivity
 
+
 **Map the System Competition, University of Oxford, UK. June 2022.**
 
 Map the System Summary of findings:
@@ -22,3 +23,9 @@ Map the System References:
 
 Map the System Excellence Awards 2022
 * https://mapthesystem.sbs.ox.ac.uk/excellence-awards-2022 
+
+
+**SOLV[ED] Youth Innovation Challenge, MIT, USA. March 2022 **
+
+Solution overview:
+* https://solve.mit.edu/challenges/solv-ed-youth-innovation-challenge/solutions/57421 
