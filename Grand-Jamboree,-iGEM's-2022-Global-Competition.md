@@ -1,4 +1,4 @@
-Grand Jamboree, iGEM's 2022 Global Competition, France. October 2022.
+**Grand Jamboree, iGEM's 2022 Global Competition, France. October 2022.**
 
 The iGEM Foundation is an independent, non-profit organization dedicated to the advancement of synthetic biology, education and competition, and the development of an open, collaborative, and cooperative community. Each year, a competition in hosted by the Foundation to push the boundaries of synthetic biology by tackling everyday issues facing the world. Working together, each team will build and test a system of their own design using interchangeable biological parts.
 
